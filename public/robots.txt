@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zgy518.github.io/vidsnap/sitemap.xml
